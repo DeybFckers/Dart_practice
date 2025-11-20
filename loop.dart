@@ -1,6 +1,6 @@
 void main(){
   //Stardard for loop
-  for(var i = 1; i <= 10; ++i){
+  for(var i = 1; i <= 10; i++){
     print('Standard for loop: $i');
   }
   //var i = 1; initialization
@@ -45,7 +45,6 @@ void main(){
   and then it will decrement the value of num by 1 till the condition is false */
   // the conditions is false if the num is 0 or less than 0 
 
-  num = 5;
   do{
     print('do-while loop: $num');
     num -= 1;
@@ -57,7 +56,7 @@ void main(){
   // the conditions is false if the num is 0 or less than 0 
 
   //for loop with break statement
-  for(var i = 0; 1< 10; ++i){
+  for(var i = 0; i < 10; i++){
     if(i > 5)break;
     print('for loop with break: $i');
   }
@@ -65,7 +64,7 @@ void main(){
   // the loop will stop because of the break statement
 
   //for loop with continue statement
-  for(var i = 0; i < 10; ++i){
+  for(var i = 0; i < 10; i++){
     if(i % 2 == 0) continue;
     print('Odd: $i');
   }
